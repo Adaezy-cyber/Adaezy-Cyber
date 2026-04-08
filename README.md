@@ -8,7 +8,8 @@ I am passionate about cybersecurity, data protection, and risk management.
 I have hands-on experience in security testing using DVWA, Meatasploitable, splunk and OWASP ZAP, and I am building skills in Governance, Risk, and Compliance (GRC) aligned with NDPA.
 
 ## Skills
-- Web Application Security Testing
+- Cybersecurity Training & Testing
+- GRC
 - Vulnerability Assessment
 - OWASP Top 10
 - Data Protection & NDPA Compliance
